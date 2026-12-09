@@ -15,6 +15,7 @@
 | Own Video Evaluation | ⏳ Not Started | Notebook section 10 not run yet |
 
 ## 1. Dataset Progress
+- **Source:** [Filipino Sign Language Dataset](https://www.kaggle.com/datasets/japorton/fsl-dataset) on Kaggle
 - **Total images:** 11,700 (450 per letter)
 - **Augmented copies:** 3,168 files (27%) have Roboflow-style `_jpg.rf.` names
 - **Truly distinct images:** 2,652 duplicate groups at a pHash Hamming distance of 6 or less (out of 11,700 files). Distinct groups per letter range from 35 (D) to 191 (Q), median 98.

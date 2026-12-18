@@ -1,0 +1,7 @@
+{
+ "source": "dataset_landmarks",
+ "n": 518,
+ "median_box_ratio": 0.7257823141472277,
+ "crop_scale": 1.3778235987673104,
+ "blur_min": 8.7082801900472
+}

@@ -1,0 +1,3 @@
+filename,signer,crop,reference,decoded,corrected,cer_raw,cer_corrected,wer_raw,wer_corrected,oov_words
+signer1_hello.mp4,signer1,True,HELLO,H E O,H E O,0.6,0.6,3.0,3.0,
+signer1_hello.mp4,signer1,False,HELLO,H E O,H E O,0.6,0.6,3.0,3.0,

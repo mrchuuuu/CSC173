@@ -1,0 +1,7 @@
+threshold,distinct_groups,min_per_letter,median_per_letter,max_per_letter,largest_group
+0,8475,238,328,413,23
+2,5317,99,200,347,75
+4,3723,47,143,249,105
+6,2652,35,98,191,128
+8,1829,22,67,154,128
+10,1144,19,40,105,130

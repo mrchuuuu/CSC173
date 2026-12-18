@@ -1,0 +1,2 @@
+backbone,naive_test_acc,grouped_test_acc,inflation_acc,naive_test_f1,grouped_test_f1,naive_test_leak_rate
+mobilenet_v3_large,0.9989,0.9975,0.0014,0.9989,0.9982,0.8536

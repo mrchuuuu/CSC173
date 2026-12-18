@@ -1,0 +1,5 @@
+level,accuracy
+Kaggle grouped test (single images),0.9975
+real video: frame-level letter accuracy,0.8462
+real video: clip-level letter accuracy,1.0
+real video: 1 - CER (corrected text),0.4

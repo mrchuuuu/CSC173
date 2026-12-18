@@ -1,0 +1,19 @@
+{
+ "decoder": {
+  "stability_n": 4,
+  "conf_thresh": 0.4,
+  "repeat_gap_s": 0.25,
+  "word_pause_s": 0.75,
+  "sent_pause_s": 2.0
+ },
+ "target_fps": 8,
+ "blur_min": 8.7082801900472,
+ "corrector": {
+  "langs": [
+   "en",
+   "fil"
+  ],
+  "top_n": 5000,
+  "edit_max": 2
+ }
+}

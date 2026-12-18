@@ -1,0 +1,4 @@
+run,split,backbone,test_images,test_acc,test_macro_f1,val_macro_f1,params_M,size_MB
+grouped_mobilenet_v3_large,grouped,mobilenet_v3_large,399,0.9975,0.9982,0.9888,4.2353,17.1529
+grouped_efficientnet_b0,grouped,efficientnet_b0,399,0.9975,0.9972,0.9949,4.0409,16.4679
+naive_mobilenet_v3_large,naive,mobilenet_v3_large,1755,0.9989,0.9989,0.9994,4.2353,17.1522

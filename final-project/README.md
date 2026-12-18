@@ -3,6 +3,7 @@
 **CSC173 Deep Computer Vision · Final Project**  
 **Author:** Adrian Raye A. Tan, 2021-0870  
 **Notebook:** `FSL_Spell.ipynb` (Google Colab)
+
 **Presentation Link:** https://drive.google.com/file/d/1yuJh728lhm-Vy9zZu_sZEbZyyC9-RYO7/view?usp=sharing
 
 FSL Spell reads Filipino Sign Language (FSL) fingerspelling from video and turns it into text. It finds the hand in each frame with MediaPipe, classifies the letter with a fine-tuned EfficientNet-B0, joins stable letters into words and sentences, and fixes misread words with an English + Filipino dictionary.
